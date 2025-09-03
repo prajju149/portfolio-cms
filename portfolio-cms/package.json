@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-cms-scaffold",
+  "version": "1.0.0",
+  "description": "Scaffold and sample data for Strapi portfolio example",
+  "scripts": {
+    "import": "node scripts/import-sample-data.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}

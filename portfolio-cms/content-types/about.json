@@ -1,0 +1,21 @@
+{
+  "singleType": true,
+  "info": {
+    "singularName": "about",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "bio": {
+      "type": "richtext"
+    },
+    "avatar": {
+      "type": "media"
+    },
+    "socialLinks": {
+      "type": "json"
+    }
+  }
+}
